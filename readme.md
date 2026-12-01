@@ -51,6 +51,7 @@ Please check the <a href="https://github.com/tobiasbueschel/awesome-pokemon/blob
 - [TCGdex](https://github.com/tcgdex/cards-database) - Multi languages Pokémon TCG API.
 - [Kotlin-Pokedex](https://github.com/mrcsxsiq/Kotlin-Pokedex) - Pokedex app built with Kotlin.
 - [graphql-pokemon](https://github.com/lucasbento/graphql-pokemon) - Get information of a Pokémon with GraphQL.
+- [TypeMatchup](https://www.typematchup.org/openapi.json) - Look up Pokémon types and calculate attack multipliers against single or dual types.
 
 #### Apps
 - [Pokemon-Showdown](https://github.com/Zarel/Pokemon-Showdown) - Pokémon battle simulator.
