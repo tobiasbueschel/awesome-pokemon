@@ -49,6 +49,7 @@ Please check the <a href="https://github.com/tobiasbueschel/awesome-pokemon/blob
 - [PokemonGO-Pokedex](https://github.com/Biuni/PokemonGO-Pokedex) - Pokédex of Pokémon GO in JSON.
 - [PokeTypes](https://github.com/fbosch/poke-types) - Get Pokémon types, weaknesses and strengths.
 - [TCGdex](https://github.com/tcgdex/cards-database) - Multi languages Pokémon TCG API.
+- [CompsAPI](https://compsapi.com/pokemon-card-price-api) - Pokémon card sold prices from eBay, TCGplayer and PSA (raw and graded), plus PSA population, as a JSON API.
 - [Kotlin-Pokedex](https://github.com/mrcsxsiq/Kotlin-Pokedex) - Pokedex app built with Kotlin.
 - [graphql-pokemon](https://github.com/lucasbento/graphql-pokemon) - Get information of a Pokémon with GraphQL.
 
