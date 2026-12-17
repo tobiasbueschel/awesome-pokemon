@@ -156,4 +156,4 @@ Please check the <a href="https://github.com/tobiasbueschel/awesome-pokemon/blob
 ## License
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, [Tobias Bueschel](http://github.com/tobiasbueschel) has waived all copyright and related or neighboring rights to this work.- [Monster Play Hub](https://monsterplayhub.com/) - Directory of Pokémon fan games, ROM hacks and browser-playable fan projects.
+To the extent possible under law, [Tobias Bueschel](http://github.com/tobiasbueschel) has waived all copyright and related or neighboring rights to this work.
